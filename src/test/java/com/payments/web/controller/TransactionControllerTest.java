@@ -49,6 +49,7 @@ class TransactionControllerTest {
                 tx.getOperationType().getOperationCode(),
                 tx.getOperationType().getDescription(),
                 tx.getAmount(),
+                tx.getBalance(),
                 tx.getEventDate()
         );
 
@@ -77,6 +78,7 @@ class TransactionControllerTest {
                 tx.getOperationType().getOperationCode(),
                 tx.getOperationType().getDescription(),
                 tx.getAmount(),
+                tx.getBalance(),
                 tx.getEventDate()
         );
 

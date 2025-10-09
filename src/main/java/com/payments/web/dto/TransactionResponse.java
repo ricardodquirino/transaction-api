@@ -8,5 +8,6 @@ public record TransactionResponse(
         String operation_code,
         String operation_description,
         BigDecimal amount,
+        BigDecimal balance,
         OffsetDateTime event_date
 ) {}

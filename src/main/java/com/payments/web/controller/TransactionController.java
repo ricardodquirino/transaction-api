@@ -27,6 +27,7 @@ public class TransactionController {
                 transaction.getOperationType().getOperationCode(),
                 transaction.getOperationType().getDescription(),
                 transaction.getAmount(),
+                transaction.getBalance(),
                 transaction.getEventDate()
         );
     }
@@ -39,6 +40,7 @@ public class TransactionController {
                         transaction.getOperationType().getOperationCode(),
                         transaction.getOperationType().getDescription(),
                         transaction.getAmount(),
+                        transaction.getBalance(),
                         transaction.getEventDate()
                 ))
                 .toList();

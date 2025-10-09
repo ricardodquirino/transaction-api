@@ -41,6 +41,9 @@ public class Transaction {
     @Column(nullable = false, precision = 15, scale = 2)
     private BigDecimal amount;
 
+    @Column(precision = 15, scale = 2)
+    private BigDecimal balance;
+
     @Column(name = "eventdate", nullable = false)
     private OffsetDateTime eventDate;
 }
